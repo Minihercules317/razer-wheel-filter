@@ -1,0 +1,14 @@
+[Unit]
+Description=Debounce the worn volume wheel on the Razer BlackWidow Elite
+
+[Service]
+ExecStart=/usr/bin/python3 /usr/local/lib/razer-wheel-filter/razer-wheel-filter.py
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
