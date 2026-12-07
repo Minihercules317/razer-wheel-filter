@@ -1,10 +1,11 @@
 [Unit]
-Description=Debounce the worn volume wheel on the Razer BlackWidow Elite
+Description=Debounce a worn keyboard volume wheel (Razer BlackWidow Elite by default)
 
 [Service]
 ExecStart=/usr/bin/python3 /usr/local/lib/razer-wheel-filter/razer-wheel-filter.py
 Restart=on-failure
 RestartSec=2
+RestartPreventExitStatus=3
 NoNewPrivileges=yes
 ProtectSystem=strict
 ProtectHome=yes
