@@ -55,3 +55,7 @@ The timings come from one worn encoder; yours may bounce differently.
 
 Pick values that leave no wrong-direction letters in the one-direction bursts, then set them as the
 `WheelFilter(...)` defaults in `wheelfilter.py` and run the installer again.
+
+## Licence
+
+MIT, see `LICENSE`.
